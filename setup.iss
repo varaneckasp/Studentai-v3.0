@@ -23,4 +23,4 @@ Name: "{commondesktop}\Studentai"; Filename: "{app}\studentai.exe"; WorkingDir: 
 Name: "{group}\Studentai"; Filename: "{app}\studentai.exe"; WorkingDir: "{app}"
 
 [Registry]
-Root: HKLM; Subkey: "SOFTWARE\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Layers"; ValueType: string; ValueName: "{app}\studentai.exe"; ValueData: "~ RUNASADMIN"; Flags: uninsdeletevalue
+Root: HKLM64; Subkey: "SOFTWARE\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Layers"; ValueType: string; ValueName: "{app}\studentai.exe"; ValueData: "~ RUNASADMIN"; Flags: uninsdeletevalue
