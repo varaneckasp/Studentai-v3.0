@@ -6,10 +6,10 @@
 #include <ctime>
 #include <fstream>
 #include <sstream>
-#include <algorithm>
 #include <chrono>
 #include "studentas.h"
 #include "funkcijos.h"
+#include <limits>
 using std::string;
 using std::vector;
 template <typename T>
@@ -272,4 +272,8 @@ int main()
         std::cout << "Neteisingas pasirinkimas!" << std::endl;
         return 1;
     }
+    std::cout << "\nPaspauskite Enter, kad uzdarytumete programa...";
+    std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+    std::cin.get();
+    return 0;
 }
