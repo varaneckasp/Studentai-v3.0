@@ -2,6 +2,68 @@
 
 C++ programa studentų duomenims įvesti, apdoroti, rūšiuoti ir skirstyti pagal galutinį pažymį. Versijų aprašymai pateikiami nuo naujausios iki seniausios.
 
+## v3.0
+
+Šioje versijoje pagal v1.5 programą sukūriau diegimo paketą naudodamas Inno Setup.
+
+### Atlikti pakeitimai
+
+- Sukurtas Setup.exe diegimo failas.
+- Programa įdiegiama į C:\Program Files\VU\Pijus-Varaneckas.
+- Automatiškai sukuriamos darbalaukio ir Start meniu nuorodos.
+- Automatiškai nustatomas programos paleidimas administratoriaus teisėmis.
+- Pridėtas programos uždarymas paspaudus Enter.
+- Programą galima pašalinti per Windows įdiegtų programų sąrašą.
+
+### Naudojimo instrukcija
+
+1. Atsisiųsti Setup.exe failą iš v3.0 Release.
+2. Paleisti diegimo failą ir įdiegti programą.
+3. Paleisti programą naudojant darbalaukio arba Start meniu nuorodą.
+4. Norint nuskaityti studentų duomenis iš failo, pirmiausia reikia sugeneruoti failą arba įkelti jį į programos aplanką.
+5. Baigus darbą paspausti Enter.
+6. Norint pašalinti programą, Windows nustatymuose pasirinkti Apps -> Installed apps -> Uninstall.
+
+### Programos diegimas
+
+![Programos diegimas](images/v30_setup.png)
+
+### Įdiegtos programos aplankas
+
+![Programos aplankas](images/v30_aplankas.png)
+
+### Darbalaukio nuoroda
+
+![Darbalaukio nuoroda](images/v30_dekstop.png)
+
+### Start meniu nuoroda
+
+![Start meniu nuoroda](images/v30_start.png)
+
+### Administratoriaus teisės
+
+![Administratoriaus teises](images/v30_admin.png)
+
+### Programos veikimas
+
+Patikrinau, ar įdiegta programa gali generuoti, nuskaityti ir apdoroti studentų duomenų failus.
+
+![Programos veikimas](images/v30_veikimas.png)
+
+### Neegzistuojančio failo skaitymas
+
+Patikrinau, ar programa pateikia klaidos pranešimą, kai pasirinktas failas neegzistuoja.
+
+![Neegzistuojancio failo skaitymas](images/v30_skaitymas_is_neegzistuojancio_failo.png)
+
+### Programos pašalinimas
+
+Patikrinau programos pašalinimą naudojant Uninstall failą ir Windows įdiegtų programų sąrašą.
+
+![Idiegtu programu sarasas](images/v30_installed_apps.png)
+
+![Programos salinimas](images/v30_salinimas.png)
+
 ## v1.5 – Abstrakti klasė ir paveldėjimas
 
 Šioje versijoje sukūriau abstrakčią klasę Zmogus, iš kurios paveldi Studentas klasė.
