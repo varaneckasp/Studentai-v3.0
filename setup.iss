@@ -21,3 +21,6 @@ Source: "build-v30\studentai.exe"; DestDir: "{app}"; Flags: ignoreversion
 [Icons]
 Name: "{commondesktop}\Studentai"; Filename: "{app}\studentai.exe"; WorkingDir: "{app}"
 Name: "{group}\Studentai"; Filename: "{app}\studentai.exe"; WorkingDir: "{app}"
+
+[Registry]
+Root: HKLM; Subkey: "SOFTWARE\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Layers"; ValueType: string; ValueName: "{app}\studentai.exe"; ValueData: "~ RUNASADMIN"; Flags: uninsdeletevalue
