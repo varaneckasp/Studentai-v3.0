@@ -10,3 +10,6 @@ add_executable(studentai
     funkcijos.cpp
     studentas.cpp
 )
+if(MINGW)
+    target_link_options(studentai PRIVATE -static)
+endif()
